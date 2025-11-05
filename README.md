@@ -18,7 +18,7 @@ Run the following commands before running any models
 
 ## Logistic Regression
 
-> python LogisticRegresion.py
+> python LogisticRegression.py
 
 ## SVM
 
